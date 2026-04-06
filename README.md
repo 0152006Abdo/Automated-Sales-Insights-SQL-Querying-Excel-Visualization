@@ -18,4 +18,5 @@ This project delivers a deep-dive analysis into sales performance, leveraging **
 
 ## 📂 Files in this Repo
 * `Sales_Analysis_Queries.sql`: Full SQL script for KPI extraction.
+* `Sales_Dashboard.xlsx`: The interactive Excel workbook.
 * `Dashboard_Preview.png`: A high-res screenshot of the final UI.
